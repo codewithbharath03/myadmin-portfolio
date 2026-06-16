@@ -154,6 +154,15 @@ section{
     margin-bottom:30px;
 }
 
+
+.hero-sub{
+    color:#60a5fa;
+    font-size:1.2rem;
+    font-weight:600;
+    margin-top:15px;
+    margin-bottom:10px;
+}
+
 .hero h1{
     font-size:5rem;
     line-height:1.05;
@@ -525,7 +534,7 @@ section{
 .html-skill{ width:95%; }
 .css-skill{ width:90%; }
 .js-skill{ width:80%; }
-.php-skill{ width:85%; }
+.php-skill{ width:75%; }
 .mysql-skill{ width:80%; }
 
 /* ===== FEATURED PANDAFI ===== */
